@@ -4,7 +4,7 @@
 
 A modern, user-friendly desktop application built with **C# and Windows Forms (WinForms)**. This project serves as a visually appealing alternative to the default Windows File Explorer, providing a robust and interactive interface to manage your operating system's files and directories efficiently.
 
-### 📄 [Click Here to Download the Full Project Report (PDF)](YOUR_PDF_LINK_HERE)
+### 📄 [Click Here to Download the Full Project Report (PDF)](https://github.com/mrkabo1/File-Management-System/blob/f82b18057deb0058efd776402873873b097e31e6/OS%20Report.pdf)
 
 ---
 
